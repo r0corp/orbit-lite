@@ -1,0 +1,33 @@
+ORBIT LITE — Claude Code untuk satu akun
+========================================
+
+Isi paket:
+  orbit-lite.exe          aplikasinya
+  PASANG.cmd              klik dua kali untuk memasang
+  pasang-orbit-lite.ps1   skrip pemasang (dipanggil PASANG.cmd)
+
+Kebutuhan:
+  - Windows 10 / 11
+  - Google Chrome (panel browser + dikte suara)
+  - Claude Code CLI (pemasang menawarkan memasangnya bila belum ada)
+
+Cara pasang:
+  1. Ekstrak zip ke folder mana saja.
+  2. Klik dua kali PASANG.cmd.
+  3. Buka "Orbit Lite" dari Start Menu atau Desktop.
+  4. Saat pertama dibuka, jendela login muncul: pilih tema, lalu login dengan akun KANTOR.
+
+Akun:
+  Orbit Lite menyimpan login di folder sendiri: %USERPROFILE%\.claude-orbit-lite
+  Akun pribadi di Claude Desktop (dan Claude Code biasa) TIDAK tersentuh dan tidak tertukar.
+  Belum login / ingin login ulang: tombol "log in" di bilah bawah.
+
+Pembaruan:
+  Orbit Lite memeriksa rilis baru di https://github.com/r0corp/orbit-lite tiap dibuka (dan tiap 6 jam).
+  Versi baru diunduh & dipasang otomatis; klik tombol "update" di bilah bawah untuk membuka ulang.
+
+Data Orbit Lite (setelan, riwayat): %APPDATA%\OrbitLite
+
+Copot:
+  Hapus folder %LOCALAPPDATA%\Programs\OrbitLite dan pintasan "Orbit Lite".
+  (Opsional) hapus %APPDATA%\OrbitLite dan %USERPROFILE%\.claude-orbit-lite untuk menghapus data & login.
